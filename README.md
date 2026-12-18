@@ -6,7 +6,7 @@
 
 <div align="center">
 
-**فارسی** · **Manifest V3** · **بدون سرور و بدون جمع‌آوری اطلاعات**
+**فارسی** · **Manifest V2** · **بدون سرور و بدون جمع‌آوری اطلاعات**
 
 </div>
 
@@ -92,7 +92,7 @@
 
 ```
 IRAN-RTL-Firefox/
-├── manifest.json          # Manifest V3 با browser_specific_settings.gecko
+├── manifest.json          # Manifest V2 با browser_specific_settings.gecko
 ├── background.js          # بک‌گراند (background.scripts): بج تب و پیام‌ها
 ├── README.md
 ├── content/
@@ -117,6 +117,7 @@ IRAN-RTL-Firefox/
 | `storage` | ذخیره و همگام‌سازی تنظیمات (افکت و میانبر) |
 | `activeTab` | خواندن وضعیت تب فعال هنگام باز کردن پاپ‌آپ |
 | `scripting` | تزریق اسکریپت در تب‌هایی که قبل از نصب باز شده‌اند |
+| `<all_urls>` | اجرای اسکریپت محتوایی روی سایت‌ها برای راست‌چین‌سازی |
 
 - ❌ بدون سرور، بدون تحلیلگر، بدون تبلیغات
 - ❌ هیچ درخواست شبکه‌ای ارسال نمی‌شود؛ محتوای صفحات ذخیره یا جایی فرستاده نمی‌شود
@@ -137,9 +138,9 @@ IRAN-RTL-Firefox/
 
 | مورد | وضعیت |
 |---|---|
-| Firefox | ✅ نسخه ۱۱۵ به بالا |
+| Firefox | ✅ (Manifest V2، پشتیبانی کامل فایرفاکس) |
 | Firefox Developer Edition / Nightly | ✅ |
-| نسخه مانیفست | V3 |
+| نسخه مانیفست | V2 (`browser_action`) |
 | شناسه افزونه (gecko id) | `iran-rtl@rezasaad` |
 | نسخه افزونه | `1.1.0` |
 
@@ -152,13 +153,6 @@ IRAN-RTL-Firefox/
 3. بعد از هر تغییر، دکمهٔ **Reload** (↻) روی کارت افزونه را بزنید.
 
 ایده‌ها و گزارش باگ را در بخش **Issues** بنویسید.
-
----
-
-## نسخه کروم
-
-اگر از Chrome یا مرورگرهای مبتنی بر Chromium استفاده می‌کنید، نسخهٔ کروم این افزونه را اینجا ببینید:
-**[rezasaad/IRAN-RTL](https://github.com/rezasaad/IRAN-RTL)**
 
 ---
 
