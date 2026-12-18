@@ -164,4 +164,4 @@ IRAN-RTL-Firefox/
 
 ## ارتباط
 
-ساخته‌شده توسط **Reza** — [@rezasaadplus](https://www.youtube.com/@rezasaadplus)
+تبدیل به نسخه فایرفاکس توسط **حمید** — [github.com/hreza137575](https://github.com/hreza137575/)
